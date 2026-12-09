@@ -15,6 +15,11 @@ if("@build_ROOT_comps@")
     find_package(ROOT CONFIG QUIET )
 endif()
 
+if("@SUPPORT_ZLIB@")
+    include(CMakeFindDependencyMacro)
+    find_dependency(ZLIB)
+endif()
+
 # Import the targets.
 include("${_dir}/Mille-targets.cmake")
 
