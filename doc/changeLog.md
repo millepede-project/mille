@@ -4,6 +4,9 @@
 
 Changes are presented in reverse chronological order.
 
+2026-12-09: 
+- Update cmake config to remove need for patching in LCG 
+
 2026-11-13: 
 - Add `.mille` to the list of file extensions auto-resolved as C-binary. 
 
